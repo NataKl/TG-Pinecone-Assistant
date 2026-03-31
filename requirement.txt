@@ -1,0 +1,7 @@
+pinecone
+openai
+python-dotenv
+
+
+#python-dotenv
+pytelegrambotapi
